@@ -21,6 +21,8 @@ Data Analysis of fictional grocery delivery service Panier Frais
 * Late_deliveries was folded into the orders table.
 * The basket_value from the orders table was used to determine revenue for the majority of the project. Reasons are outlined in the decisions section.
 
+![Data Model Screenshot](https://github.com/hamyqueso/panier-frais-analysis/blob/main/screenshots/model.png)
+
 ## Recommendations
 
 * Customers are more likely to place multiple orders if enrolled in the Frais+ plan instead of the standard plan (98.5% vs 89.0%) and repeat customers account for 94.7% of total revenue. If we were to offer the Frais+ Plan at a discount to new users we could increase the number of repeat orders, and thus increase revenue. To check this we can analyze the percentage of customers placing repeat orders and see if that increases with an increase of Frais+ members.  Potentially the % revenue may not increase due to the fact that many standard members are still placing multiple orders.
